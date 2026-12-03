@@ -1,0 +1,439 @@
+body {
+
+    background-color: white;
+
+    margin: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+
+.container {
+
+    padding: 20px;
+
+    min-width: 1000px;
+
+    min-height: 400px;
+
+    border-radius: 10px;
+
+    border: 5px solid rgb(45, 62, 77);
+
+    text-align: center;
+}
+
+
+/* Summary */
+
+.actionContainer {
+
+    padding: 20px;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+#Balance {
+
+    padding: 20px;
+
+    background-color: #F2F7FE;
+
+    border-radius: 10px;
+
+    width: 200px;
+
+    border: #cbdbf3 solid;
+}
+
+
+#Balance p {
+
+    color: #1351CA;
+}
+
+
+#income {
+
+    padding: 20px;
+
+    background-color: #F3FCF5;
+
+    border-radius: 10px;
+
+    width: 200px;
+
+    border: #cefad8 solid;
+}
+
+
+#income p {
+
+    color: #17853D;
+}
+
+
+#expenses {
+
+    padding: 20px;
+
+    background-color: #FEF2F3;
+
+    border-radius: 10px;
+
+    width: 200px;
+
+    border: #efc6c9 solid;
+}
+
+
+#expenses p {
+
+    color: #C41D3A;
+}
+
+
+/* Header */
+
+.header {
+
+    padding: 20px;
+
+    background-color: rgb(24, 92, 148);
+
+    border-radius: 10px;
+}
+
+
+/* Transactions Container */
+
+.subContainer {
+
+    padding: 30px;
+
+    min-width: 200px;
+
+    min-height: 150px;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    border: 2px solid rgb(31, 60, 84);
+
+    border-radius: 10px;
+
+    text-align: left;
+
+    overflow-x: auto;
+}
+
+
+/* Transactions Title */
+
+.transactionTitle {
+
+    color: rgb(20, 29, 86);
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-top: 0;
+
+    margin-bottom: 20px;
+}
+
+
+/* Header Row */
+
+.fstrow {
+
+    display: grid;
+
+    grid-template-columns:
+        0.5fr
+        2fr
+        1fr
+        1.5fr
+        1.5fr
+        1fr;
+
+    align-items: center;
+
+    background-color: rgb(238, 242, 245);
+
+    border-radius: 5px;
+
+    padding: 15px;
+
+    margin-bottom: 5px;
+
+    min-width: 850px;
+}
+
+
+.fstrow p {
+
+    color: rgb(45, 62, 77);
+
+    font-weight: bold;
+
+    margin: 0;
+}
+
+
+/* Transaction Rows */
+
+.subrow {
+
+    display: grid;
+
+    grid-template-columns:
+        0.5fr
+        2fr
+        1fr
+        1.5fr
+        1.5fr
+        1fr;
+
+    align-items: center;
+
+    background-color: rgb(250, 252, 253);
+
+    border-radius: 5px;
+
+    border-bottom: 1px solid #bbbbc6;
+
+    padding: 15px;
+
+    min-width: 850px;
+}
+
+
+.subrow p {
+
+    color: rgb(45, 62, 77);
+
+    margin: 0;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+
+/* Income */
+
+.incomeText {
+
+    color: #17853D !important;
+}
+
+
+.incomeAmount {
+
+    color: #17853D !important;
+}
+
+
+/* Expense */
+
+.expenseText {
+
+    color: #C41D3A !important;
+}
+
+
+.expenseAmount {
+
+    color: #C41D3A !important;
+}
+
+
+/* Buttons */
+
+button {
+
+    cursor: pointer;
+
+    background-color: #C41D3A;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    font-weight: bold;
+
+    font-size: 14px;
+
+    padding: 8px 12px;
+    opacity: 0.9;
+}
+.addbtn{
+    background-color: rgb(8, 71, 122);
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    font-size: 15px;
+}
+
+
+button:hover {
+
+    opacity: 1;
+}
+
+
+/* Delete Button */
+
+.deleteButton {
+
+    background-color: #2eb01a;
+
+    font-size: 12px;
+
+    padding: 7px 10px;
+}
+
+
+/* Main Add Transaction Button */
+
+/* #addbtn {
+
+    
+} */
+
+
+/* Paragraph */
+
+p {
+
+    color: rgb(206, 212, 224);
+
+    font-size: 16px;
+
+    font-weight: bold;
+}
+
+ .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    justify-content: center;
+    align-items: center;
+}
+
+#form-box {
+    position: relative;
+
+    width: 400px;
+
+    padding: 30px;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+}
+
+#form-box h2 {
+    margin-top: 10px;
+    margin-bottom: 25px;
+
+    color: rgb(20, 29, 86);
+}
+
+
+/* Form */
+
+#form-box form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+
+/* Inputs */
+
+#form-box input {
+    width: 100%;
+
+    padding: 12px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #bbb;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+}
+
+
+/* Close X button */
+
+#canclbtn {
+    position: absolute;
+
+    top: 10px;
+    right: 10px;
+
+    padding: 8px 12px;
+
+    background: none;
+
+    color: rgb(8, 71, 122);
+
+    border: rgb(8, 71, 122) solid;
+    font-weight: 50px;
+   
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+
+/* Add button */
+
+#form-box form button {
+    padding: 12px;
+
+    background-color: rgb(8, 71, 122);
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}

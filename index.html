@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Expense Tracker</h1>
+            <p>Welcome to the Expense Tracker!</p>
+        </div>
+
+
+        <div class="actionContainer">
+
+            <div id="Balance">
+                <p>Balance</p>
+                <p id="balanceAmount">4850 ETB</p>
+            </div>
+
+            <div id="income">
+                <p>Income</p>
+                <p id="incomeAmount">5000 ETB</p>
+            </div>
+
+            <div id="expenses">
+                <p>Expenses</p>
+                <p id="expensesAmount">150 ETB</p>
+            </div>
+
+        </div>
+
+
+        <!-- Transactions Container -->
+        <div class="subContainer">
+
+            <div id="transactions">
+                
+
+                <p class="transactionTitle">Transactions</p>
+
+                <!-- Table Header -->
+                <div class="fstrow">
+
+                    <p>#</p>
+                    <p>Description</p>
+                    <p>Type</p>
+                    <p>Amount</p>
+                    <p>Date</p>
+                    <p>Actions</p>
+
+                </div> 
+                <div id="transactionList">
+                 
+
+                
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- Add Transaction Button -->
+        <button class="addbtn" id="addbtn">
+            Add transaction
+        </button>
+        <div id="modal" class="modal">
+            
+          
+            <div id="form-box">
+                <button id="canclbtn">X</button>
+
+                <h2> Adding new transaction...</h2>
+        <form id="transactionForm">
+
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="Description"
+                     required>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Amount"
+                    min="0"
+                    required>
+
+            <select id="type" required>
+                <option value="">Select type</option>
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+
+
+            <input
+                type="date"
+                id="date"
+                required>
+
+            <button class="addbtn" type="submit">
+                Add transaction
+            </button>
+
+        </form>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
